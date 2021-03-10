@@ -17,9 +17,9 @@
 
 ## Royalty
 
-* pawn_bestRoyalTitle
-* pawn_bestRoyalTitleIndef
-* pawn_bestRoyalTitleDef
-* pawn_bestRoyalTitleFaction
+* **pawn_bestRoyalTitle**
+* **pawn_bestRoyalTitleIndef**
+* **pawn_bestRoyalTitleDef**
+* **pawn_bestRoyalTitleFaction**
 
 *todo*
