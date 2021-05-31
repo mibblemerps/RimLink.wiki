@@ -9,4 +9,6 @@ You'll have to port forward the server through your router if you want it to be 
 At this point the server is fully functional. Type `help` for a basic command list.
 
 ## Linux
+> ⚠ At the moment there is a bug that causes the server to use 100% CPU when running on Linux via Mono. See [Issue #37](https://github.com/mitchfizz05/RimLink/issues/37).
+
 The server can be run via Mono on Linux. On a Debian/Ubuntu based system, run `sudo apt install mono-complete`, then run the server with `mono TradeServer.exe`.
