@@ -9,4 +9,4 @@ You'll have to port forward the server through your router if you want it to be 
 At this point the server is fully functional. Type `help` for a basic command list.
 
 ## Linux
-The server can be run via Mono on Linux.
+The server can be run via Mono on Linux. On a Debian/Ubuntu based system, run `sudo apt install mono-complete`, then run the server with `mono TradeServer.exe`.
