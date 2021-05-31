@@ -6,4 +6,7 @@ Try and run the server. It will try to obtain the RimWorld assembly (a required 
 
 You'll have to port forward the server through your router if you want it to be accessible outside of your network. RimLink uses port `35565` over TCP.
 
-At this point the server is fully functional. Type help for a basic command list.
+At this point the server is fully functional. Type `help` for a basic command list.
+
+## Linux
+The server can be run via Mono on Linux.
