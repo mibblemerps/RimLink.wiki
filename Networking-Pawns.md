@@ -6,7 +6,7 @@ The mod will pull the data listed below and package it up into a networkable for
 
 Inevitably (particularly with mods), it's possible that some data about the pawn will be missed, or worse even, the mod will fail to pull some data. This is a problem, particularly if the person who lent their colonist receives them back with data missing.
 
-The way we deal with this is when you lend a colonist, they are still stored in your save. When you receive that colonist back, the data received is applied on top of the one still in your save file. This means any missed data, or data not viable to send (like social relations) are not lost.
+The way we deal with this is when you lend a colonist, they are still stored in your save in a despawned state. When you receive that colonist back, the data received is applied on top of the one still in your save file. This means any missed data, or data not viable to send (like social relations) are not lost.
 
 Of course this system is far from flawless, and I encourage you to open an issue if you notice any data missing when sending/receiving colonists.
 
