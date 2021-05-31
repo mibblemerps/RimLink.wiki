@@ -2,7 +2,7 @@ First you need to download the server files. These can be obtained from the [rel
 
 Then you can edit the server config file (`server-settings.json`). A setting of note in there is anticheat (defaults to off).
 
-Try and run the server. It will try to obtain the RimWorld assembly (a required dependency that I legally cannot distribute) from the default Steam install directory. If it cannot find it, it will direct you to copy it yourself. You'll then have to restart the server.
+Try and run the server. It will try to obtain the RimWorld assembly (a required dependency that I legally cannot distribute) from the default RimWorld Steam install directory. If it cannot find it, it will direct you to copy it yourself. You'll then have to restart the server.
 
 You'll have to port forward the server through your router if you want it to be accessible outside of your network. RimLink uses port `35562` over TCP.
 
